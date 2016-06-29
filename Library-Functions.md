@@ -1,4 +1,3 @@
-# Function List:
 ### PlotLine
 ##### Definition
 `int PlotLine(int x0, int y0, int x1, int y1, unsigned char color);`

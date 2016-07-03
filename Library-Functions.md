@@ -1,17 +1,37 @@
 ### PlotLine
 ##### Definition
-`int PlotLine(int x0, int y0, int x1, int y1, unsigned char color);`
+`void PlotLine(int x0, int y0, int x1, int y1, int color);`
+##### Arguments 
+* `x0` - X start coordinate for the line 
+* `y0` - Y start coordinate for the line 
+* `x1` - X end coordinate for the line
+* `y1` - Y end coordinate for the line
+* `color` - color of the line
+ 
 ##### Description
-Funcition excepts two endpoints (`x0,y0 x1,y1`) and plots a line between them. The color of the line is defined as an 8-bit value (`color`).
+Funcition excepts two endpoints (`x0,y0 x1,y1`) and plots a line between them. The color of the line is defined as `color`, and should have the proper RGB bit components for your display. 
+
+_See also:_
++ **PlotVLine**
++ **PlotHLine**
 <hr>
+
 ### PlotVLine
 ##### Definition
-`void PlotVLine(int x, int y, int length, unsigned char color);`
+`void PlotVLine(int x, int y, int length, int color);`
+##### Arguments 
+* `x` - X start coordinate for the line
+* `y` - Y start coordinate for the line 
+* `length` - Length of the line 
+* `color` - Color of the line 
+
 ##### Description 
-Function excepts an endpoint (`x,y`) and a length (`length`) and plots a vertical line with those values. Use this for vertical lines instead of the PlotLine function, as this one is specifically optomized for vertical lines. The color of the line is defined as an 8-bit value (`color`).  
+Function excepts an endpoint (`x,y`) and a length (`length`) and plots a vertical line with those values. `length` can be either positive or negative, where a positive is a forward direction, and a negative is a backwards direction. It is recommended to use this function for vertical lines instead of **PlotLine**, as this function is specifically optimized for vertical lines.  The color of the line is defined as `color`, and should have the proper RGB bit components for your display.  
 <hr>
+
+
 ### PlotHLine
 ##### Definition
-`void PlotHLine(int x, int y, int length, unsigned char color);`
+`void PlotHLine(int x, int y, int length, int color);`
 ##### Description
 Function excepts an endpoint (`x,y`) and a length (`length`) and plots a horizontal line with those values. Use this for horizontal lines instead of the PlotLine function, as this one is specifically optomized for horizontal lines. The color of the Line is defined as an 8-bit value (`color`).

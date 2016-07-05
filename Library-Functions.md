@@ -54,9 +54,45 @@ This function excepts an endpoint (`x,y`) and a length (`length`) and plots a ho
 * `color` - Color of the rectangle 
 
 ##### Description 
+This function excepts a x and y coordinate (`x,y`) and a width (`w`) and height (`h`) and plots a rectangle with those values. `w` and `h` can be either negative or positive, where a negative is backwards/downwards direction and a positive is a forward/upward direction, respectively. The color of the rectangle is defined as `color`, and should have the proper RGB bit components for your display. 
 
 _See also:_
 + **PlotFilledRectangle**
 + **PlotRoundedRect**
 + **PlotFilledRoundedRect**
 <hr>
+
+
+### PlotFilledRectangle 
+##### Definition
+`void PlotFilledRectangle(int x, int y, int w, int h, int color);`
+
+##### Description 
+Function is equivalent to **PlotRectangle** except it plots a filled version of it. Please see the section on **PlotRectangle** for more details.
+<hr>
+
+
+### PlotRoundedRect 
+##### Definition
+`void PlotRoundedRect(int x, int y, int w, int h, int r, int color);`
+##### Arguments 
+* `x` - X coordinate for the top left corner of the rectangle 
+* `y` - Y coordinate for the top left corner of the rectangle
+* `w` - Width of the rectangle
+* `h` - Height of the rectangle 
+* `r` - Radius of the rectangles corners 
+* `color` - Color of the rectangle 
+
+##### Description 
+This function excepts a x and y coordinate (`x,y`), a width (`w`) and height (`h`), and a corner radius (`r`) and plots a rectangle with rounded corners with those values. `w` and `h` can be either negative or positive, where a negative is backwards/downwards direction and a positive is a forward/upward direction, respectively. The color of the rectangle is defined as `color`, and should have the proper RGB bit components for your display. 
+<hr>
+
+
+### PlotFilledRoundedRect
+##### Definition
+`void PlotFilledRoundedRect(int x, int y, int w, int h, int r, int color);`
+
+##### Description 
+Function is equivalent to **PlotRoundedRect** except it plots a filled version of it. Please see the section on **PlotRoundedRect** for more details.
+<hr>
+

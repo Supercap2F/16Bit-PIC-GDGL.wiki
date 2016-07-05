@@ -116,7 +116,7 @@ _See also:_
 
 ### PlotFilledCircle
 ##### Definition
-`int PlotFilledCircle(int x0, int y0, int r, int color);`
+`int PlotFilledCircle(int x, int y, int r, int color);`
 
 ##### Description 
 Function is equivalent to **PlotCircle** except it plots a filled version of it. Please see the section on **PlotCircle** for more details.

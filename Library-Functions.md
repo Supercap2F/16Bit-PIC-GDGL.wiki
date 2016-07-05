@@ -96,3 +96,29 @@ This function excepts a x and y coordinate (`x,y`), a width (`w`) and height (`h
 Function is equivalent to **PlotRoundedRect** except it plots a filled version of it. Please see the section on **PlotRoundedRect** for more details.
 <hr>
 
+
+### PlotCircle 
+##### Definition
+`int  PlotCircle(int x, int y, int r, int color);`
+##### Arguments 
+* `x` - X coordinate for the center of the circle
+* `y` - Y coordinate for the center of the circle
+* `r` - Radius of the circle
+* `color` - Color of the rectangle 
+
+##### Description 
+This function excepts a x (`x`) and y (`y`) coordinate for the center of the circle, and the radius (`r`) of the circle. The color of the circle is defined as `color`, and should have the proper RGB bit components for your display.
+
+_See also:_
++ **PlotFilledCircle**
+<hr>
+
+
+### PlotFilledCircle
+##### Definition
+`int PlotFilledCircle(int x0, int y0, int r, int color);`
+
+##### Description 
+Function is equivalent to **PlotCircle** except it plots a filled version of it. Please see the section on **PlotCircle** for more details.
+<hr>
+
